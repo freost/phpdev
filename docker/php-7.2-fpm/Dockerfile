@@ -33,4 +33,4 @@ RUN docker-php-ext-enable xdebug
 # Install pcntl
 
 RUN docker-php-ext-configure pcntl --enable-pcntl
-RUN docker-php-ext-install pdo pdo_mysql pcntl
+RUN docker-php-ext-install pcntl
